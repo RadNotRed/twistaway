@@ -11,13 +11,13 @@ dependencies:
     sdk: flutter
   flutter_secure_storage: ^11.2.0
   flutter_tts: ^4.2.3
-  geolocator: ^14.1.2
+  geolocator: ^14.2.0
   latlong2: ^0.10.1
   maplibre_gl: ^0.28.1
-  http: ^1.6.0
+  http: ^1.7.0
   pointer_interceptor: 0.10.1+2
   url_launcher: ^6.3.3
-  flutter_appauth: ^13.1.0
+  flutter_appauth: ^13.2.0
 
 dev_dependencies:
   flutter_lints: ^6.0.0
